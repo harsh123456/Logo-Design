@@ -1,110 +1,110 @@
 
-=== 01-uruli-triad-lockup.svg  (2244 bytes)
+=== agy-01-uruli-triad-lockup.svg  (2244 bytes)
 viewBox 0 0 749 256 · aspect 2.926 (horizontal)
 colours 1: #111111 · gradients 0 · anchors 120
 margins L38.7 R25.2 T43.8 B45.3 · bbox fill 0.596
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 01-uruli-triad-symbol.svg  (780 bytes)
+=== agy-01-uruli-triad-symbol.svg  (780 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 27
 margins L24.0 R24.0 T20.0 B22.0 · bbox fill 0.679
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 02-leaf-cut-t-lockup.svg  (2999 bytes)
+=== agy-02-leaf-cut-t-lockup.svg  (2999 bytes)
 viewBox 0 0 651 256 · aspect 2.543 (horizontal)
 colours 1: #111111 · gradients 0 · anchors 122
 margins L43.4 R26.0 T51.6 B51.5 · bbox fill 0.534
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 02-leaf-cut-t-symbol.svg  (575 bytes)
+=== agy-02-leaf-cut-t-symbol.svg  (575 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 22
 margins L30.0 R30.0 T30.0 B30.0 · bbox fill 0.586
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 03-tr-monogram-lockup.svg  (1986 bytes)
+=== agy-03-tr-monogram-lockup.svg  (1986 bytes)
 viewBox 0 0 751 256 · aspect 2.934 (horizontal)
 colours 1: #111111 · gradients 0 · anchors 120
 margins L38.7 R25.2 T53.2 B53.1 · bbox fill 0.535
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 03-tr-monogram-symbol.svg  (522 bytes)
+=== agy-03-tr-monogram-symbol.svg  (522 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 27
 margins L24.0 R28.0 T32.0 B32.0 · bbox fill 0.598
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 04-triyaans-wordmark-icon.svg  (478 bytes)
+=== agy-04-triyaans-wordmark-icon.svg  (478 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 18
 margins L26.0 R26.0 T32.0 B34.0 · bbox fill 0.591
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 04-triyaans-wordmark.svg  (2666 bytes)
+=== agy-04-triyaans-wordmark.svg  (2666 bytes)
 viewBox 0 0 594 256 · aspect 2.32 (wide)
 colours 1: #111111 · gradients 0 · anchors 100
 margins L32.0 R34.5 T52.1 B49.3 · bbox fill 0.536
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 05-ashta-seal-lockup.svg  (2031 bytes)
+=== agy-05-ashta-seal-lockup.svg  (2031 bytes)
 viewBox 0 0 320 256 · aspect 1.25 (square)
 colours 1: #111111 · gradients 0 · anchors 121
 margins L14.0 R14.0 T26.6 B26.6 · bbox fill 0.723
 · INFO [complexity] 121 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
 production-readiness score: 99/100 (heuristic)
 
-=== 05-ashta-seal-symbol.svg  (724 bytes)
+=== agy-05-ashta-seal-symbol.svg  (724 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 27
 margins L26.6 R26.6 T26.6 B26.6 · bbox fill 0.627
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 06-tiffin-pal-lockup.svg  (4086 bytes)
+=== agy-06-tiffin-pal-lockup.svg  (4086 bytes)
 viewBox 0 0 649 256 · aspect 2.535 (horizontal)
 colours 1: #111111 · gradients 0 · anchors 167
 margins L43.9 R25.6 T46.9 B46.8 · bbox fill 0.566
 · INFO [complexity] 167 anchor points (library median 75.0, p75 155.0). Check every point earns its place.
 production-readiness score: 99/100 (heuristic)
 
-=== 06-tiffin-pal-symbol.svg  (1205 bytes)
+=== agy-06-tiffin-pal-symbol.svg  (1205 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 60
 margins L30.7 R30.7 T24.0 B24.0 · bbox fill 0.618
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 07-mandapa-hearth-lockup.svg  (2053 bytes)
+=== agy-07-mandapa-hearth-lockup.svg  (2053 bytes)
 viewBox 0 0 773 256 · aspect 3.02 (horizontal)
 colours 1: #111111 · gradients 0 · anchors 124
 margins L48.1 R25.8 T50.0 B44.8 · bbox fill 0.569
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 07-mandapa-hearth-symbol.svg  (589 bytes)
+=== agy-07-mandapa-hearth-symbol.svg  (589 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 30
 margins L36.0 R36.0 T28.0 B21.4 · bbox fill 0.58
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 08-thali-grid-lockup.svg  (3168 bytes)
+=== agy-08-thali-grid-lockup.svg  (3168 bytes)
 viewBox 0 0 646 256 · aspect 2.523 (horizontal)
 colours 1: #111111 · gradients 0 · anchors 139
 margins L38.2 R26.1 T47.4 B49.0 · bbox fill 0.561
 ✔ no issues found
 production-readiness score: 100/100 (heuristic)
 
-=== 08-thali-grid-symbol.svg  (744 bytes)
+=== agy-08-thali-grid-symbol.svg  (744 bytes)
 viewBox 0 0 256 256 · aspect 1.0 (square)
 colours 1: #111111 · gradients 0 · anchors 39
 margins L24.0 R24.0 T22.0 B24.0 · bbox fill 0.667

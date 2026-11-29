@@ -5,7 +5,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import typeface  # noqa: E402
+import agy_typeface as typeface  # noqa: E402
 
 
 INK = "#111111"
@@ -391,25 +391,25 @@ def main():
         sym_svg = wrap_svg(256, 256, f"{title} symbol", f'  <g id="symbol">\n{sym_body}\n  </g>')
         lock_svg = make_lockup(sym_body, wmode, f"{title} lockup", s_sc, gap, w_sc, tr)
         for folder, suf in ((idir, "-v3"), (cdir, "")):
-            with open(os.path.join(folder, f"{slug}-symbol{suf}.svg"), "w") as fh:
+            with open(os.path.join(folder, f"agy-{slug}-symbol{suf}.svg"), "w") as fh:
                 fh.write(sym_svg)
-            with open(os.path.join(folder, f"{slug}-lockup{suf}.svg"), "w") as fh:
+            with open(os.path.join(folder, f"agy-{slug}-lockup{suf}.svg"), "w") as fh:
                 fh.write(lock_svg)
 
     wm_svg = concept_04_wordmark()
     wm_icon_svg = wrap_svg(256, 256, "Triyaans bespoke wordmark icon", f'  <g id="symbol">\n{concept_04_icon()}\n  </g>')
     for folder, suf in ((idir, "-v3"), (cdir, "")):
-        with open(os.path.join(folder, f"04-triyaans-wordmark{suf}.svg"), "w") as fh:
+        with open(os.path.join(folder, f"agy-04-triyaans-wordmark{suf}.svg"), "w") as fh:
             fh.write(wm_svg)
-        with open(os.path.join(folder, f"04-triyaans-wordmark-icon{suf}.svg"), "w") as fh:
+        with open(os.path.join(folder, f"agy-04-triyaans-wordmark-icon{suf}.svg"), "w") as fh:
             fh.write(wm_icon_svg)
 
     seal_sym = wrap_svg(256, 256, "Triyaans Ashta seal small symbol", f'  <g id="symbol">\n{concept_05_symbol()}\n  </g>')
     seal_lock = concept_05_lockup()
     for folder, suf in ((idir, "-v3"), (cdir, "")):
-        with open(os.path.join(folder, f"05-ashta-seal-symbol{suf}.svg"), "w") as fh:
+        with open(os.path.join(folder, f"agy-05-ashta-seal-symbol{suf}.svg"), "w") as fh:
             fh.write(seal_sym)
-        with open(os.path.join(folder, f"05-ashta-seal-lockup{suf}.svg"), "w") as fh:
+        with open(os.path.join(folder, f"agy-05-ashta-seal-lockup{suf}.svg"), "w") as fh:
             fh.write(seal_lock)
 
     print("Generated all 16 v3 concept SVGs.")
