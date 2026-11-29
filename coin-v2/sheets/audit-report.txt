@@ -1,0 +1,44 @@
+
+=== v2-a-heritage-emerald.svg  (43463 bytes)
+viewBox 0 0 1024 1024 · aspect 1.0 (square)
+colours 21: #6b4514 #3d2407 #986927 #241403 #fcf4dc #ead08c #7b4e12 #482b06 #b47f2b #d5a44e #1b523b #0d2d20 #05160f #205d43 #0c2a1e #04130c #7a341d #b85535 #d97757 #020d08 #061911 · gradients 15 · anchors 1641
+margins L52.0 R47.0 T52.0 B44.5 · bbox fill 0.818
+▲ WARN [many-colors] 21 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 15 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 1641 anchor points — more than 95% of comparable reference logos (median 53.0). Simplify: fewer points, merged shapes, less detail.
+▲ WARN [near-miss-angle] 24 straight edge(s) are 0.3–3° off a clean angle — they read as mistakes. Snap them: 134.6° (→135°) len 54.7 at (249,293); 57.3° (→60°) len 46.1 at (339,288); 122.3° (→120°) len 66.5 at (556,234); 117.3° (→120°) len 61.6 at (691,231); 117.3° (→120°) len 49.0 at (624,251); 104.2° (→105°) len 46.4 at (435,792) …. (Expected — and fine — for type set on a curve or deliberately rotated elements.)
+▲ WARN [tiny-detail] 1 sub-shape(s) smaller than 1/48 of the canvas (≈1 px at 48 px): 9.0×8.5 at (502,416). They vanish when small — enlarge, merge or remove them, or provide a small-size version.
+· INFO [transparency] Uses transparency/opacity. Overlap effects need a solid-colour fallback for print and embroidery.
+production-readiness score: 59/100 (heuristic)
+
+=== v2-b-claude-terracotta-inlay.svg  (44317 bytes)
+viewBox 0 0 1024 1024 · aspect 1.0 (square)
+colours 20: #704a1b #3b2409 #a37435 #211303 #fdf7e7 #eed79b #734912 #422706 #b27e31 #d2a152 #163f30 #0b2219 #05120d #1a4837 #0a1f17 #040f0a #742e18 #c25937 #df8260 #020a07 · gradients 15 · anchors 1665
+margins L52.0 R47.0 T52.0 B44.5 · bbox fill 0.818
+▲ WARN [many-colors] 20 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 15 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 1665 anchor points — more than 95% of comparable reference logos (median 53.0). Simplify: fewer points, merged shapes, less detail.
+▲ WARN [near-miss-angle] 24 straight edge(s) are 0.3–3° off a clean angle — they read as mistakes. Snap them: 134.6° (→135°) len 54.7 at (249,293); 57.3° (→60°) len 46.1 at (339,288); 122.3° (→120°) len 66.5 at (556,234); 117.3° (→120°) len 61.6 at (691,231); 117.3° (→120°) len 49.0 at (624,251); 104.2° (→105°) len 46.4 at (435,792) …. (Expected — and fine — for type set on a curve or deliberately rotated elements.)
+▲ WARN [tiny-detail] 1 sub-shape(s) smaller than 1/48 of the canvas (≈1 px at 48 px): 9.0×8.5 at (502,416). They vanish when small — enlarge, merge or remove them, or provide a small-size version.
+· INFO [transparency] Uses transparency/opacity. Overlap effects need a solid-colour fallback for print and embroidery.
+production-readiness score: 59/100 (heuristic)
+
+=== v2-c-sovereign-milled.svg  (52704 bytes)
+viewBox 0 0 1024 1024 · aspect 1.0 (square)
+colours 21: #664212 #382206 #946728 #1e1102 #faf2d8 #e6c77b #6e460f #3f2505 #b07c2b #cc9842 #174a38 #0a271d #04130e #1e5843 #09241a #03100b #7a341d #b85535 #d97757 #020b07 #051710 · gradients 15 · anchors 1989
+margins L53.6 R49.1 T53.6 B46.8 · bbox fill 0.811
+▲ WARN [many-colors] 21 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 15 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 1989 anchor points — more than 95% of comparable reference logos (median 53.0). Simplify: fewer points, merged shapes, less detail.
+▲ WARN [near-miss-angle] 24 straight edge(s) are 0.3–3° off a clean angle — they read as mistakes. Snap them: 134.6° (→135°) len 54.7 at (249,293); 57.3° (→60°) len 46.1 at (339,288); 122.3° (→120°) len 66.5 at (556,234); 117.3° (→120°) len 61.6 at (691,231); 117.3° (→120°) len 49.0 at (624,251); 104.2° (→105°) len 46.4 at (435,792) …. (Expected — and fine — for type set on a curve or deliberately rotated elements.)
+▲ WARN [tiny-detail] 21 sub-shape(s) smaller than 1/48 of the canvas (≈1 px at 48 px): 14.0×14.0 at (506,286); 14.0×14.0 at (506,728); 14.0×14.0 at (285,507); 14.0×14.0 at (727,507) …. They vanish when small — enlarge, merge or remove them, or provide a small-size version.
+· INFO [transparency] Uses transparency/opacity. Overlap effects need a solid-colour fallback for print and embroidery.
+production-readiness score: 59/100 (heuristic)
+
+=== v2-flat-master.svg  (9001 bytes)
+viewBox 0 0 1024 1024 · aspect 1.0 (square)
+colours 1: #141413 · gradients 0 · anchors 376
+margins L52.0 R52.0 T52.0 B52.0 · bbox fill 0.807
+▲ WARN [complex] 376 anchor points — more than 95% of comparable reference logos (median 53.0). Simplify: fewer points, merged shapes, less detail.
+▲ WARN [near-miss-angle] 6 straight edge(s) are 0.3–3° off a clean angle — they read as mistakes. Snap them: 134.6° (→135°) len 54.7 at (246,289); 57.3° (→60°) len 46.1 at (336,284); 122.3° (→120°) len 66.5 at (553,230); 117.3° (→120°) len 61.6 at (688,226); 117.3° (→120°) len 49.0 at (621,247); 104.2° (→105°) len 46.4 at (432,788). (Expected — and fine — for type set on a curve or deliberately rotated elements.)
+production-readiness score: 84/100 (heuristic)
