@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — TR Vessel Monogram symbol</title>
+  <g id="symbol">
+    <path fill="#111111" fill-rule="evenodd" d="M41.3,32 H208 L190.7,62 H106 V224 H76 V62 H24 Z M122,78 H178 C208,78 228,94 228,118 C228,136 212,148 186,150 L228,224 H194 L154.7,156 H152 V224 H122 Z M152,102 H176 C192,102 199,108 199,117 C199,126 192,132 176,132 H152 Z"/>
+  </g>
+</svg>

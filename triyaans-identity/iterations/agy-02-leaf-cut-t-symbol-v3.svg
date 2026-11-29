@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Spice-Cut T symbol</title>
+  <g id="symbol">
+    <path fill="#111111" fill-rule="evenodd" d="M40,30 H216 A10,10 0 0 1 226,40 V74 A10,10 0 0 1 216,84 H184 C177,84 174,88 174,95 V216 A10,10 0 0 1 164,226 H92 A10,10 0 0 1 82,216 V95 C82,88 79,84 72,84 H40 A10,10 0 0 1 30,74 V40 A10,10 0 0 1 40,30 Z M154,46 C150,74 156,108 156,138 C156,168 143,188 125,202 C108,186 98,162 100,130 C102,92 124,62 154,46 Z"/>
+  </g>
+</svg>
