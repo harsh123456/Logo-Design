@@ -1,0 +1,77 @@
+
+=== 01-emerald-brass-uruli-flat.svg  (1358 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #111111 · gradients 0 · anchors 39
+margins L24.0 R24.0 T24.0 B24.0 · bbox fill 0.661
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== 01-emerald-brass-uruli-lockup.svg  (18121 bytes)
+viewBox 0 0 733 256 · aspect 2.863 (horizontal)
+colours 24: #fff7c8 #e4a632 #7d4e07 #f6cc56 #5e3803 #593503 #bd821c #fff1ae #1d7049 #0c3824 #051d12 #fff7ce #edc04c #a16812 #fffce2 #f6ce5e #d49222 #7d4b06 #452903 #03120b #cfa23b #0b3522 #c88e24 #5a3b08 · gradients 6 · anchors 860
+margins L31.1 R25.9 T36.1 B34.4 · bbox fill 0.668
+▲ WARN [many-colors] 24 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 6 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 860 anchor points — more than 95% of comparable reference logos (median 75.0). Simplify: fewer points, merged shapes, less detail.
+▲ WARN [tiny-detail] 8 sub-shape(s) smaller than 1/32 of the lockup height (≈1 px at 32 px tall): 7.6×7.0 at (83,70); 3.8×7.2 at (125,61); 4.0×7.4 at (140,64); 4.7×5.1 at (164,174) …. They vanish when small — enlarge, merge or remove them, or provide a small-size version.
+production-readiness score: 68/100 (heuristic)
+
+=== 01-emerald-brass-uruli-symbol.svg  (12766 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 20: #fff7c8 #e4a632 #7d4e07 #f6cc56 #5e3803 #593503 #bd821c #fff1ae #1d7049 #0c3824 #051d12 #fff7ce #edc04c #a16812 #fffce2 #f6ce5e #d49222 #7d4b06 #452903 #03120b · gradients 6 · anchors 549
+margins L16.0 R14.2 T16.0 B13.8 · bbox fill 0.779
+▲ WARN [many-colors] 20 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 6 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 549 anchor points — more than 95% of comparable reference logos (median 53.0). Simplify: fewer points, merged shapes, less detail.
+▲ WARN [near-miss-angle] 48 straight edge(s) are 0.3–3° off a clean angle — they read as mistakes. Snap them: 133.3° (→135°) len 15.1 at (60,75); 43.3° (→45°) len 18.5 at (69,70); 43.3° (→45°) len 18.5 at (80,85); 27.3° (→30°) len 12.2 at (89,64); 27.2° (→30°) len 10.9 at (96,72); 57.3° (→60°) len 21.5 at (87,78) …. (Expected — and fine — for type set on a curve or deliberately rotated elements.)
+production-readiness score: 68/100 (heuristic)
+
+=== 02-copper-espresso-davara-flat.svg  (647 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #111111 · gradients 0 · anchors 26
+margins L18.0 R18.0 T18.0 B18.0 · bbox fill 0.739
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== 02-copper-espresso-davara-lockup.svg  (9115 bytes)
+viewBox 0 0 733 256 · aspect 2.863 (horizontal)
+colours 23: #ffe8c2 #df7c26 #6b2706 #ed9b3c #4a1a03 #4a1b04 #ba621a #ffe2ae #4e2311 #240d05 #110502 #fffbf0 #f4d395 #c8872f #fffdf7 #fcebc8 #c97e26 #87420c #381302 #0b0301 #df842c #c86a1e #6b2d0c · gradients 6 · anchors 408
+margins L31.1 R25.9 T36.1 B34.4 · bbox fill 0.668
+▲ WARN [many-colors] 23 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 6 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 408 anchor points — more than 95% of comparable reference logos (median 75.0). Simplify: fewer points, merged shapes, less detail.
+production-readiness score: 76/100 (heuristic)
+
+=== 02-copper-espresso-davara-symbol.svg  (3767 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 20: #ffe8c2 #df7c26 #6b2706 #ed9b3c #4a1a03 #4a1b04 #ba621a #ffe2ae #4e2311 #240d05 #110502 #fffbf0 #f4d395 #c8872f #fffdf7 #fcebc8 #c97e26 #87420c #381302 #0b0301 · gradients 6 · anchors 97
+margins L16.0 R14.2 T16.0 B13.8 · bbox fill 0.779
+▲ WARN [many-colors] 20 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 6 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+· INFO [complexity] 97 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 83/100 (heuristic)
+
+=== 03-terracotta-mandapa-crest-flat.svg  (1039 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #111111 · gradients 0 · anchors 53
+margins L28.0 R28.0 T20.0 B20.0 · bbox fill 0.659
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== 03-terracotta-mandapa-crest-lockup.svg  (10047 bytes)
+viewBox 0 0 733 256 · aspect 2.863 (horizontal)
+colours 32: #fff5c4 #e3a32e #784407 #f2c249 #572e03 #522603 #b07318 #ffefa6 #a62b1e #6e150e #3e0906 #fffbf2 #f2dfbe #d7b482 #ffe27a #f29b1b #c9580a #fff6c4 #ebb944 #9a5c0c #fffde8 #f7d469 #c98a24 #401e03 #260504 #450b06 #c9a87c #b37010 #df9d2e #4a0d09 #c8831a #7a1f14 · gradients 7 · anchors 464
+margins L39.3 R25.9 T37.8 B36.0 · bbox fill 0.648
+▲ WARN [many-colors] 32 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 7 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+▲ WARN [complex] 464 anchor points — more than 95% of comparable reference logos (median 75.0). Simplify: fewer points, merged shapes, less detail.
+production-readiness score: 76/100 (heuristic)
+
+=== 03-terracotta-mandapa-crest-symbol.svg  (4692 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 28: #fff5c4 #e3a32e #784407 #f2c249 #572e03 #522603 #b07318 #ffefa6 #a62b1e #6e150e #3e0906 #fffbf2 #f2dfbe #d7b482 #ffe27a #f29b1b #c9580a #fff6c4 #ebb944 #9a5c0c #fffde8 #f7d469 #c98a24 #401e03 #260504 #450b06 #c9a87c #b37010 · gradients 7 · anchors 153
+margins L26.0 R24.2 T18.0 B15.8 · bbox fill 0.698
+▲ WARN [many-colors] 28 distinct colours. ~75% of reference logos use ≤3; each extra colour costs recall and reproduction.
+▲ WARN [gradient] 7 gradient(s). Keep a flat-colour master; gradients weaken in print and at small sizes (~19% of reference logos use them).
+· INFO [complexity] 153 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+production-readiness score: 83/100 (heuristic)

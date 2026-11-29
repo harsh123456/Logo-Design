@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Terracotta and Gold Mandapa Crest</title>
+  <defs>
+    <linearGradient id="c_gold_out" gradientUnits="userSpaceOnUse" x1="36" y1="24" x2="220" y2="232">
+      <stop offset="0%" stop-color="#FFF5C4"/>
+      <stop offset="28%" stop-color="#E3A32E"/>
+      <stop offset="56%" stop-color="#784407"/>
+      <stop offset="82%" stop-color="#F2C249"/>
+      <stop offset="100%" stop-color="#572E03"/>
+    </linearGradient>
+    <linearGradient id="c_gold_in" gradientUnits="userSpaceOnUse" x1="36" y1="24" x2="220" y2="232">
+      <stop offset="0%" stop-color="#522603"/>
+      <stop offset="52%" stop-color="#B07318"/>
+      <stop offset="100%" stop-color="#FFEFA6"/>
+    </linearGradient>
+    <radialGradient id="c_terra" gradientUnits="userSpaceOnUse" cx="106" cy="96" r="134">
+      <stop offset="0%" stop-color="#A62B1E"/>
+      <stop offset="60%" stop-color="#6E150E"/>
+      <stop offset="100%" stop-color="#3E0906"/>
+    </radialGradient>
+    <linearGradient id="c_stone" gradientUnits="userSpaceOnUse" x1="58" y1="42" x2="196" y2="152">
+      <stop offset="0%" stop-color="#FFFBF2"/>
+      <stop offset="60%" stop-color="#F2DFBE"/>
+      <stop offset="100%" stop-color="#D7B482"/>
+    </linearGradient>
+    <linearGradient id="c_hearth" gradientUnits="userSpaceOnUse" x1="128" y1="88" x2="128" y2="152">
+      <stop offset="0%" stop-color="#FFE27A"/>
+      <stop offset="55%" stop-color="#F29B1B"/>
+      <stop offset="100%" stop-color="#C9580A"/>
+    </linearGradient>
+    <linearGradient id="c_brass" gradientUnits="userSpaceOnUse" x1="64" y1="160" x2="194" y2="208">
+      <stop offset="0%" stop-color="#FFF6C4"/>
+      <stop offset="48%" stop-color="#EBB944"/>
+      <stop offset="100%" stop-color="#9A5C0C"/>
+    </linearGradient>
+    <linearGradient id="c_thali_hi" gradientUnits="userSpaceOnUse" x1="60" y1="164" x2="196" y2="176">
+      <stop offset="0%" stop-color="#FFFDE8"/>
+      <stop offset="60%" stop-color="#F7D469"/>
+      <stop offset="100%" stop-color="#C98A24"/>
+    </linearGradient>
+  </defs>
+  <g id="symbol">
+    <path fill="#401E03" d="M81.8 50.2C81.8 30.2 103.4 20.2 129.8 20.2C156.2 20.2 177.8 30.2 177.8 50.2H215.8C226.8 50.2 231.8 55.2 231.8 66.2V168.2C231.8 207.2 175.8 230.2 129.8 240.2C83.8 230.2 27.8 207.2 27.8 168.2V66.2C27.8 55.2 32.8 50.2 43.8 50.2Z"/>
+    <path fill="url(#c_gold_out)" d="M80 48C80 28 101.6 18 128 18C154.4 18 176 28 176 48H214C225 48 230 53 230 64V166C230 205 174 228 128 238C82 228 26 205 26 166V64C26 53 31 48 42 48Z"/>
+    <path fill="url(#c_gold_in)" d="M87.22 55.23C87.22 36.5 105.57 26.5 128 26.5C150.43 26.5 168.78 36.5 168.78 55.23H205.5C216.5 55.23 221.5 60.23 221.5 71.22V162.6C221.5 198.88 170.18 219.5 128 229.5C85.83 219.5 34.5 198.88 34.5 162.6V71.22C34.5 60.23 39.5 55.23 50.5 55.23Z"/>
+    <path fill="url(#c_terra)" d="M91.47 59.48C91.47 41.5 107.91 31.5 128 31.5C148.09 31.5 164.53 41.5 164.53 59.48H200.5C211.5 59.48 216.5 64.47 216.5 75.47V160.6C216.5 195.28 167.93 214.5 128 224.5C88.08 214.5 39.5 195.28 39.5 160.6V75.47C39.5 64.47 44.5 59.48 55.5 59.48Z"/>
+    <path fill="#260504" d="M60,154.5 V94.5 C60,85.5 65,80.5 74,80.5 H97 V66.5 C97,51.5 111,42.5 130,42.5 C149,42.5 163,51.5 163,66.5 V80.5 H186 C195,80.5 200,85.5 200,94.5 V154.5 Z M59,164.5 Q130,178.5 201,164.5 C195,194.5 166,210.5 130,210.5 C94,210.5 65,194.5 59,164.5 Z"/>
+    <path fill="url(#c_hearth)" d="M115,152 V102 A13,13 0 0 1 141,102 V152 Z M72,152 V114 A9.5,9.5 0 0 1 91,114 V152 Z M165,152 V114 A9.5,9.5 0 0 1 184,114 V152 Z"/>
+    <path fill="#450B06" d="M115,152 V102 A13,13 0 0 1 141,102 V152 H135.5 V106 A10,10 0 0 0 119.5,106 V152 Z M72,152 V114 A9.5,9.5 0 0 1 91,114 V152 H86.5 V117 A7.5,7.5 0 0 0 75.5,117 V152 Z M165,152 V114 A9.5,9.5 0 0 1 184,114 V152 H179.5 V117 A7.5,7.5 0 0 0 168.5,117 V152 Z"/>
+    <path fill="url(#c_stone)" fill-rule="evenodd" d="M58,152 V92 C58,83 63,78 72,78 H95 V64 C95,49 109,40 128,40 C147,40 161,49 161,64 V78 H184 C193,78 198,83 198,92 V152 Z M115,152 V102 A13,13 0 0 1 141,102 V152 Z M72,152 V114 A9.5,9.5 0 0 1 91,114 V152 Z M165,152 V114 A9.5,9.5 0 0 1 184,114 V152 Z"/>
+    <path fill="#C9A87C" d="M58,89 H198 V93 H58 Z M95,64 H161 V67.5 H95 Z"/>
+    <path fill="url(#c_brass)" d="M57,162 Q128,176 199,162 C193,192 164,208 128,208 C92,208 63,192 57,162 Z"/>
+    <path fill="url(#c_thali_hi)" d="M59,163 Q128,176.5 197,163 Q195.5,166.5 193,167.5 Q128,180.5 63,167.5 Q60.5,166.5 59,163 Z"/>
+    <path fill="#B37010" d="M138,173 Q169,170 199,162 C193,192 164,208 128,208 C122,208 117,207.5 112,206.5 C130,200 140,188 138,173 Z"/>
+  </g>
+</svg>

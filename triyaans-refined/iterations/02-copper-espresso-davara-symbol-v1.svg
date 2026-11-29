@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Copper and Espresso Davara T Emblem</title>
+  <defs>
+    <linearGradient id="b_copper_out" gradientUnits="userSpaceOnUse" x1="34" y1="34" x2="222" y2="222">
+      <stop offset="0%" stop-color="#FFE8C2"/>
+      <stop offset="28%" stop-color="#DF7C26"/>
+      <stop offset="56%" stop-color="#6B2706"/>
+      <stop offset="82%" stop-color="#ED9B3C"/>
+      <stop offset="100%" stop-color="#4A1A03"/>
+    </linearGradient>
+    <linearGradient id="b_copper_in" gradientUnits="userSpaceOnUse" x1="34" y1="34" x2="222" y2="222">
+      <stop offset="0%" stop-color="#4A1B04"/>
+      <stop offset="52%" stop-color="#BA621A"/>
+      <stop offset="100%" stop-color="#FFE2AE"/>
+    </linearGradient>
+    <radialGradient id="b_espresso" gradientUnits="userSpaceOnUse" cx="104" cy="92" r="128">
+      <stop offset="0%" stop-color="#4A2110"/>
+      <stop offset="62%" stop-color="#240D05"/>
+      <stop offset="100%" stop-color="#110502"/>
+    </radialGradient>
+    <linearGradient id="b_crema" gradientUnits="userSpaceOnUse" x1="76" y1="70" x2="184" y2="196">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="50%" stop-color="#F5D99F"/>
+      <stop offset="100%" stop-color="#CB8B32"/>
+    </linearGradient>
+    <linearGradient id="b_lit" gradientUnits="userSpaceOnUse" x1="76" y1="70" x2="156" y2="170">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFF3D2"/>
+    </linearGradient>
+    <linearGradient id="b_shade" gradientUnits="userSpaceOnUse" x1="120" y1="90" x2="184" y2="196">
+      <stop offset="0%" stop-color="#C77F26"/>
+      <stop offset="100%" stop-color="#7D3B0A"/>
+    </linearGradient>
+  </defs>
+  <g id="symbol">
+    <path fill="#381302" d="M14 128 A114 114 0 1 1 242 128 A114 114 0 1 1 14 128 Z"/>
+    <path fill="url(#b_copper_out)" d="M16 128 A112 112 0 1 1 240 128 A112 112 0 1 1 16 128 Z"/>
+    <path fill="url(#b_copper_in)" d="M28 128 A100 100 0 1 1 228 128 A100 100 0 1 1 28 128 Z"/>
+    <path fill="url(#b_espresso)" d="M34 128 A94 94 0 1 1 222 128 A94 94 0 1 1 34 128 Z"/>
+    <path fill="#0B0301" fill-rule="evenodd" d="M45.5 130 A84 84 0 1 1 213.5 130 A84 84 0 1 1 45.5 130 Z M48 130 A81.5 81.5 0 1 0 211 130 A81.5 81.5 0 1 0 48 130 Z M82.2 72.8H178.2C184.2 72.8 188.2 76.8 188.2 82.8V85.8C188.2 91.8 184.2 95.8 178.2 95.8H163.2L146.05 153.8C145.55 157.8 142.05 159.8 137.05 159.8H123.35C118.35 159.8 114.85 157.8 114.35 153.8L97.2 95.8H82.2C76.2 95.8 72.2 91.8 72.2 85.8V82.8C72.2 76.8 76.2 72.8 82.2 72.8Z M68.2 168.8H192.2C195.2 168.8 196.2 172.8 193.2 175.8L186.2 178.8C178.2 194.8 158.2 200.8 130.2 200.8C102.2 200.8 82.2 194.8 74.2 178.8L67.2 175.8C64.2 172.8 65.2 168.8 68.2 168.8Z"/>
+    <path fill="url(#b_copper_out)" fill-rule="evenodd" d="M44 128 A84 84 0 1 1 212 128 A84 84 0 1 1 44 128 Z M46.5 128 A81.5 81.5 0 1 0 209.5 128 A81.5 81.5 0 1 0 46.5 128 Z"/>
+    <path fill="url(#b_crema)" d="M80 70H176C182 70 186 74 186 80V83C186 89 182 93 176 93H161L143.85 151C143.35 155 139.85 157 134.85 157H121.15C116.15 157 112.65 155 112.15 151L95 93H80C74 93 70 89 70 83V80C70 74 74 70 80 70Z M66 166H190C193 166 194 170 191 173L184 176C176 192 156 198 128 198C100 198 80 192 72 176L65 173C62 170 63 166 66 166Z"/>
+    <path fill="url(#b_lit)" d="M80 72.5H176C179.5 72.5 182 74.5 183 77.5H73C74 74.5 76.5 72.5 80 72.5Z M98 93H116L122 154H120.15C116.15 154 114.15 152 113.65 149L98 93Z M68 168H188L185 171.5H71Z"/>
+    <path fill="url(#b_shade)" d="M138 93H161L143.85 151C143.35 155 139.85 157 134.85 157H134C141 138 142 114 138 93Z M132 174H184C176 191 156 198 128 198C122 198 116 197.5 111 196.8C126 192 134 184 132 174Z"/>
+  </g>
+</svg>
