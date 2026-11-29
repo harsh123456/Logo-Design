@@ -1,0 +1,654 @@
+[
+ {
+  "file": "01-uruli-triad-lockup.svg",
+  "bytes": 2244,
+  "viewBox": [
+   0.0,
+   0.0,
+   749.0,
+   256.0
+  ],
+  "aspect": 2.926,
+  "aspect_class": "horizontal",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 120,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   38.72,
+   43.8,
+   723.8,
+   210.72
+  ],
+  "margins": {
+   "left": 38.7,
+   "right": 25.2,
+   "top": 43.8,
+   "bottom": 45.3
+  },
+  "bbox_fill_ratio": 0.596,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "01-uruli-triad-symbol.svg",
+  "bytes": 780,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 27,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   24.0,
+   20.0,
+   232.0,
+   234.0
+  ],
+  "margins": {
+   "left": 24.0,
+   "right": 24.0,
+   "top": 20.0,
+   "bottom": 22.0
+  },
+  "bbox_fill_ratio": 0.679,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "02-leaf-cut-t-lockup.svg",
+  "bytes": 2999,
+  "viewBox": [
+   0.0,
+   0.0,
+   651.0,
+   256.0
+  ],
+  "aspect": 2.543,
+  "aspect_class": "horizontal",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 122,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   43.4,
+   51.6,
+   625.0,
+   204.48
+  ],
+  "margins": {
+   "left": 43.4,
+   "right": 26.0,
+   "top": 51.6,
+   "bottom": 51.5
+  },
+  "bbox_fill_ratio": 0.534,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "02-leaf-cut-t-symbol.svg",
+  "bytes": 575,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 22,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   30.0,
+   30.0,
+   226.0,
+   226.0
+  ],
+  "margins": {
+   "left": 30.0,
+   "right": 30.0,
+   "top": 30.0,
+   "bottom": 30.0
+  },
+  "bbox_fill_ratio": 0.586,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "03-tr-monogram-lockup.svg",
+  "bytes": 1986,
+  "viewBox": [
+   0.0,
+   0.0,
+   751.0,
+   256.0
+  ],
+  "aspect": 2.934,
+  "aspect_class": "horizontal",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 120,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   38.72,
+   53.16,
+   725.8,
+   202.92
+  ],
+  "margins": {
+   "left": 38.7,
+   "right": 25.2,
+   "top": 53.2,
+   "bottom": 53.1
+  },
+  "bbox_fill_ratio": 0.535,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "03-tr-monogram-symbol.svg",
+  "bytes": 522,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 27,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   24.0,
+   32.0,
+   228.0,
+   224.0
+  ],
+  "margins": {
+   "left": 24.0,
+   "right": 28.0,
+   "top": 32.0,
+   "bottom": 32.0
+  },
+  "bbox_fill_ratio": 0.598,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "04-triyaans-wordmark-icon.svg",
+  "bytes": 478,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 18,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   26.0,
+   32.0,
+   230.0,
+   222.0
+  ],
+  "margins": {
+   "left": 26.0,
+   "right": 26.0,
+   "top": 32.0,
+   "bottom": 34.0
+  },
+  "bbox_fill_ratio": 0.591,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "04-triyaans-wordmark.svg",
+  "bytes": 2666,
+  "viewBox": [
+   0.0,
+   0.0,
+   594.0,
+   256.0
+  ],
+  "aspect": 2.32,
+  "aspect_class": "wide",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 100,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   32.0,
+   52.1,
+   559.5,
+   206.7
+  ],
+  "margins": {
+   "left": 32.0,
+   "right": 34.5,
+   "top": 52.1,
+   "bottom": 49.3
+  },
+  "bbox_fill_ratio": 0.536,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "05-ashta-seal-lockup.svg",
+  "bytes": 2031,
+  "viewBox": [
+   0.0,
+   0.0,
+   320.0,
+   256.0
+  ],
+  "aspect": 1.25,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 121,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   14.0,
+   26.65,
+   306.0,
+   229.35
+  ],
+  "margins": {
+   "left": 14.0,
+   "right": 14.0,
+   "top": 26.6,
+   "bottom": 26.6
+  },
+  "bbox_fill_ratio": 0.723,
+  "score": 99,
+  "findings": [
+   {
+    "level": "INFO",
+    "code": "complexity",
+    "message": "121 anchor points (library median 53.0, p75 95.5). Check every point earns its place."
+   }
+  ]
+ },
+ {
+  "file": "05-ashta-seal-symbol.svg",
+  "bytes": 724,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 27,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   26.65,
+   26.65,
+   229.35,
+   229.35
+  ],
+  "margins": {
+   "left": 26.6,
+   "right": 26.6,
+   "top": 26.6,
+   "bottom": 26.6
+  },
+  "bbox_fill_ratio": 0.627,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "06-tiffin-pal-lockup.svg",
+  "bytes": 4086,
+  "viewBox": [
+   0.0,
+   0.0,
+   649.0,
+   256.0
+  ],
+  "aspect": 2.535,
+  "aspect_class": "horizontal",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 167,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   43.92,
+   46.92,
+   623.4,
+   209.16
+  ],
+  "margins": {
+   "left": 43.9,
+   "right": 25.6,
+   "top": 46.9,
+   "bottom": 46.8
+  },
+  "bbox_fill_ratio": 0.566,
+  "score": 99,
+  "findings": [
+   {
+    "level": "INFO",
+    "code": "complexity",
+    "message": "167 anchor points (library median 75.0, p75 155.0). Check every point earns its place."
+   }
+  ]
+ },
+ {
+  "file": "06-tiffin-pal-symbol.svg",
+  "bytes": 1205,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 60,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   30.66,
+   24.0,
+   225.34,
+   232.0
+  ],
+  "margins": {
+   "left": 30.7,
+   "right": 30.7,
+   "top": 24.0,
+   "bottom": 24.0
+  },
+  "bbox_fill_ratio": 0.618,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "07-mandapa-hearth-lockup.svg",
+  "bytes": 2053,
+  "viewBox": [
+   0.0,
+   0.0,
+   773.0,
+   256.0
+  ],
+  "aspect": 3.02,
+  "aspect_class": "horizontal",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 124,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   48.08,
+   50.04,
+   747.2,
+   211.17
+  ],
+  "margins": {
+   "left": 48.1,
+   "right": 25.8,
+   "top": 50.0,
+   "bottom": 44.8
+  },
+  "bbox_fill_ratio": 0.569,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "07-mandapa-hearth-symbol.svg",
+  "bytes": 589,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 30,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   36.0,
+   28.0,
+   220.0,
+   234.58
+  ],
+  "margins": {
+   "left": 36.0,
+   "right": 36.0,
+   "top": 28.0,
+   "bottom": 21.4
+  },
+  "bbox_fill_ratio": 0.58,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "08-thali-grid-lockup.svg",
+  "bytes": 3168,
+  "viewBox": [
+   0.0,
+   0.0,
+   646.0,
+   256.0
+  ],
+  "aspect": 2.523,
+  "aspect_class": "horizontal",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 139,
+  "library_anchor_percentiles": {
+   "p10": 23.0,
+   "p25": 37.0,
+   "median": 75.0,
+   "p75": 155.0,
+   "p90": 257.8,
+   "p95": 379.45
+  },
+  "content_bbox": [
+   38.24,
+   47.42,
+   619.9,
+   207.02
+  ],
+  "margins": {
+   "left": 38.2,
+   "right": 26.1,
+   "top": 47.4,
+   "bottom": 49.0
+  },
+  "bbox_fill_ratio": 0.561,
+  "score": 100,
+  "findings": []
+ },
+ {
+  "file": "08-thali-grid-symbol.svg",
+  "bytes": 744,
+  "viewBox": [
+   0.0,
+   0.0,
+   256.0,
+   256.0
+  ],
+  "aspect": 1.0,
+  "aspect_class": "square",
+  "colors": [
+   "#111111"
+  ],
+  "gradients": 0,
+  "anchors": 39,
+  "library_anchor_percentiles": {
+   "p10": 21.0,
+   "p25": 31.0,
+   "median": 53.0,
+   "p75": 95.5,
+   "p90": 194.0,
+   "p95": 274.0
+  },
+  "content_bbox": [
+   24.0,
+   22.0,
+   232.0,
+   232.0
+  ],
+  "margins": {
+   "left": 24.0,
+   "right": 24.0,
+   "top": 22.0,
+   "bottom": 24.0
+  },
+  "bbox_fill_ratio": 0.667,
+  "score": 100,
+  "findings": []
+ }
+]

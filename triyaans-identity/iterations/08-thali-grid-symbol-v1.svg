@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Thali Bento Grid symbol</title>
+  <g id="symbol">
+    <path fill="#111111" fill-rule="evenodd" d="M24,62 C24,38 72,22 128,22 C184,22 232,38 232,62 V200 A32,32 0 0 1 200,232 H56 A32,32 0 0 1 24,200 Z M44,64 C44,50 82,42 128,42 C174,42 212,50 212,64 V112 H44 Z M44,132 H118 V212 H60 A16,16 0 0 1 44,196 Z M138,132 H212 V196 A16,16 0 0 1 196,212 H138 Z"/>
+    <path fill="#111111" d="M96,102 A32,32 0 0 1 160,102 Z M60,193 C60,168 74,154 102,151 C99,179 85,193 60,193 Z M154,194 L154,152 L196,194 Z"/>
+  </g>
+</svg>

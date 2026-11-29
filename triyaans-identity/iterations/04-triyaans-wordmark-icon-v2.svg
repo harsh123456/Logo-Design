@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans bespoke wordmark icon</title>
+  <g id="symbol">
+    <path fill="#111111" d="M26,42 C74,34 166,34 230,32 C226,48 222,60 216,68 C184,66 154,66 122,66 V222 H90 V66 C66,66 44,68 32,72 C29,62 27,52 26,42 Z M154,132 H186 V222 H154 Z M171,76 C188,89 194,108 184,121 C174,133 156,130 150,116 C144,102 154,87 171,76 Z"/>
+  </g>
+</svg>

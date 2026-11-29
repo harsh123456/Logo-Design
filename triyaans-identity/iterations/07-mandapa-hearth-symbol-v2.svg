@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Mandapa Hearth symbol</title>
+  <g id="symbol">
+    <path fill="#111111" fill-rule="evenodd" d="M42,152 V92 C42,80 50,74 62,74 H88 V58 C88,40 104,28 128,28 C152,28 168,40 168,58 V74 H194 C206,74 214,80 214,92 V152 Z M62,152 V112 A11,11 0 0 1 84,112 V152 Z M114,152 V96 A14,14 0 0 1 142,96 V152 Z M172,152 V112 A11,11 0 0 1 194,112 V152 Z"/>
+    <path fill="#111111" d="M36,166 Q128,186 220,166 A96,96 0 0 1 36,166 Z"/>
+  </g>
+</svg>

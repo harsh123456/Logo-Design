@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Leaf-Cut T symbol</title>
+  <g id="symbol">
+    <path fill="#111111" fill-rule="evenodd" d="M128,26 C184,26 226,56 226,100 C226,148 182,192 128,234 C74,192 30,148 30,100 C30,56 72,26 128,26 Z M64,76 H192 V102 H142 V194 H114 V102 H64 Z"/>
+  </g>
+</svg>
