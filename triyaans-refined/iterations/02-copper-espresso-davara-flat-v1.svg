@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Triyaans — Davara T (One-Color Flat Master)</title>
+  <g id="symbol" fill="#111111">
+    <path fill-rule="evenodd" d="M18 128 A110 110 0 1 1 238 128 A110 110 0 1 1 18 128 Z M80 70H176C182 70 186 74 186 80V83C186 89 182 93 176 93H161L143.85 151C143.35 155 139.85 157 134.85 157H121.15C116.15 157 112.65 155 112.15 151L95 93H80C74 93 70 89 70 83V80C70 74 74 70 80 70Z M66 166H190C193 166 194 170 191 173L184 176C176 192 156 198 128 198C100 198 80 192 72 176L65 173C62 170 63 166 66 166Z"/>
+  </g>
+</svg>
